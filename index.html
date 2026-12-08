@@ -17,9 +17,12 @@
   html,body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}
   a{color:inherit}
   .wrap{max-width:1180px;margin:0 auto;padding:0 28px}
-  header{padding:72px 0 40px;border-bottom:1px solid var(--rule)}
+  .banner{width:100%;height:min(68vh,720px);overflow:hidden;background:#e9e6df}
+  .banner img{width:100%;height:100%;object-fit:cover;object-position:50% 62%;display:block}
+  header{padding:56px 0 40px;border-bottom:1px solid var(--rule)}
   .eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
   h1{font-family:var(--serif);font-weight:400;font-size:clamp(40px,6vw,72px);line-height:1.02;margin:14px 0 18px;letter-spacing:-.01em}
+  .lede.lm-show{margin-top:16px}
   .lede{font-family:var(--serif);font-size:20px;line-height:1.5;max-width:720px;margin:0;color:#2f2d29}
   .meta-row{display:flex;flex-wrap:wrap;gap:28px;margin-top:28px;font-size:13px;color:var(--muted)}
   .meta-row b{display:block;color:var(--ink);font-weight:500;font-size:14px;margin-top:2px}
@@ -69,11 +72,13 @@
 </style>
 </head>
 <body>
+<div class="banner"><img src="images/banner.jpg" alt="Works by Lorenzo Masnah installed on the studio wall"></div>
 <header>
   <div class="wrap">
     <div class="eyebrow">Collector Catalogue · Available Works</div>
     <h1>Lorenzo Masnah</h1>
     <p class="lede">Colombian-born artist working at the meeting point of digital imagery and analog process. Silkscreen, stencil, plotter and laser mark-making sit alongside hand-painted gesture in collage-driven works on identity, media and cultural memory. Many of the pieces here grow out of <em>The Noosphere Tribe</em>, the artist's 10,000-piece generative collage collection on Ethereum, carrying its avatars, traits and raw metadata off the screen and onto linen, paper and found material.</p>
+    <p class="lede lm-show">This selection of works was shown for the release of the “This is Not a CryptoPunk” zine at NODE Studios NYC.</p>
     <div class="meta-row">
       <div>Works in this edition<b id="total">—</b></div>
       <div>Enquiries<b><a href="mailto:loro@masnah.studio" target="_top">loro@masnah.studio</a></b></div>
@@ -179,7 +184,7 @@ const WORKS = [
   "title": "Angelica (Discos)",
   "year": "2026",
   "series": "Discos",
-  "medium": "Paint on paper",
+  "medium": "Paint and pencil on paper",
   "size": "11.5 × 8.25 in.",
   "price": "$500",
   "sold": false,
@@ -192,7 +197,7 @@ const WORKS = [
   "title": "Mi Canoita (Discos)",
   "year": "2026",
   "series": "Discos",
-  "medium": "Paint on paper",
+  "medium": "Paint and pencil on paper",
   "size": "11.5 × 8.25 in.",
   "price": "$500",
   "sold": false,
@@ -686,7 +691,7 @@ const WORKS = [
   "title": "Punk #4346 (Not a Punk)",
   "year": "2026",
   "series": "Not a Punk",
-  "medium": "Paint and pencil on linen",
+  "medium": "Paint on linen",
   "size": "20 × 20 in.",
   "price": "$3,000",
   "sold": false,
@@ -857,7 +862,7 @@ const WORKS = [
   "series": "Laser",
   "medium": "Laser on paper, framed",
   "size": "17.5 × 13.25 in.",
-  "price": "$800",
+  "price": "$1,200",
   "sold": false,
   "note": "",
   "img": "images/LM-0058.jpg",
